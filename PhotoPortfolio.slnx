@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="photoportfolio.client/photoportfolio.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="PhotoPortfolio.Server/PhotoPortfolio.Server.csproj" />
+</Solution>
